@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AJ Frozen Food | Wholesale & Retail</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+<header class="header">
+    <div class="container">
+
+        <h1>AJ <span>FROZEN FOOD</span></h1>
+
+        <nav class="nav">
+
+            <button class="nav-toggle" aria-label="Open menu">
+                ☰
+            </button>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <button class="cart-btn" data-cart-open>
+                Cart (<span data-cart-count>0</span>)
+            </button>
+
+        </nav>
+
+    </div>
+</header>
+
+    <!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <h2>Welcome to AJ Frozen Food</h2>
+
+        <p>Your Trusted Wholesale and Retail Frozen Food Store.</p>
+
+        <p>Fresh Choices. Quality Frozen Foods.</p>
+
+        <a href="shop.html" class="btn">Shop Now</a>
+    </div>
+
+    <div class="hero-offer">
+        <h2>Buy 10, Get 10% Discount</h2>
+        <p>On your 10th Visit!</p>
+    </div>
+</section>
+<!-- Service Highlights -->
+<section class="service-highlights">
+    <div class="container service-grid">
+
+        <div class="service-item">
+            <span>❄️</span>
+            <h3>Quality Frozen Foods</h3>
+            <p>Quality products for your home and business.</p>
+        </div>
+
+        <div class="service-item">
+            <span>🛒</span>
+            <h3>Wholesale & Retail</h3>
+            <p>Shop with us in any quantity you need.</p>
+        </div>
+
+        <div class="service-item">
+            <span>🏷️</span>
+            <h3>Great Value</h3>
+            <p>Enjoy great value on our frozen food products.</p>
+        </div>
+
+        <div class="service-item">
+            <span>🤝</span>
+            <h3>Friendly Service</h3>
+            <p>We are always happy to serve you.</p>
+        </div>
+
+    </div>
+</section>
+<!-- About Section -->
+<section class="about" id="about">
+    <div class="container">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>About AJ Frozen Food</h2>
+                <p>
+                    AJ Frozen Food is your trusted destination for quality
+                    frozen chicken, fish, meat and other frozen products.
+                </p>
+                <p>
+                    We serve both wholesale and retail customers, offering
+                    quality products and great value.
+                </p>
+                <a href="shop.html" class="btn">Shop With Us</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <div class="container">
+            <h2>Our Products</h2>
+            <p>Explore our range of frozen food products.</p>
+
+            <a href="shop.html" class="btn">Explore Products</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>Phone: +233 24 252 4811</p>
+            <p>Location: Kojo Ashong, Amasaman</p>
+            <p>Wholesale and Retail</p>
+        </div>
+    </section>
+    <!-- Shopping Cart Drawer -->
+<div class="overlay" data-cart-close></div>
+
+<aside class="cart" id="cart" aria-hidden="true">
+
+    <div class="cart-head">
+        <h2>My Shopping Cart</h2>
+        <button data-cart-close>✕</button>
+    </div>
+
+    <div class="cart-items" id="cart-items"></div>
+
+<div class="cart-foot">
+    <h3 id="cart-total">Total: GH₵0.00</h3>
+
+    <button data-checkout>
+        Proceed to Checkout
+    </button>
+</div>
+
+</aside>
+<!-- Footer -->
+<footer class="footer">
+    <p>© 2026 AJ Frozen Food. All Rights Reserved.</p>
+</footer>
+
+
+  
+    <script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/home.js"></script>
+
+</body>
+</html>
