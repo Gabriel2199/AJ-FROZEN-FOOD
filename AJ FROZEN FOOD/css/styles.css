@@ -1,0 +1,650 @@
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8fc;
+    color: #222;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HEADER */
+.header {
+    background: #0750a0;
+    padding: 20px 0;
+    color: white;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.header h1 {
+    font-size: 25px;
+}
+
+.header h1 span {
+    color: #b8e7ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b8e7ff;
+}
+
+/* HERO SECTION */
+.hero { 
+    background: url("../images/frozen-food.jpg");
+    min-height: 350px;
+    background:
+        linear-gradient(
+            rgba(0, 40, 100, 0.35),
+            rgba(0, 40, 100, 0.35)
+        ),
+        url("../images/frozen-food.jpg");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    text-align: left;
+    color: white;
+    padding: 50px 6%;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-content h2 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.hero-offer {
+    background: #0750a0;
+    border: 3px solid #ffd700;
+    border-radius: 25px;
+    padding: 25px;
+    max-width: 240px;
+    text-align: center;
+    color: white;
+}
+
+.hero-offer h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.hero-offer p {
+    font-weight: bold;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    background: #159ed0;
+    color: white;
+    padding: 13px 30px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0750a0;
+    transform: translateY(-3px);
+}
+
+/* ABOUT SECTION */
+.about {
+    padding: 65px 0;
+    text-align: center;
+    background: white;
+}
+
+.about h2,
+.products h2,
+.contact h2 {
+    font-size: 30px;
+    color: #0750a0;
+    margin-bottom: 15px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 17px;
+}
+
+/* PRODUCTS SECTION */
+.products {
+    padding: 65px 0;
+    text-align: center;
+    background: #eaf5fc;
+}
+
+.products p {
+    margin-bottom: 25px;
+}
+
+/* CONTACT SECTION */
+.contact {
+    padding: 65px 0;
+    text-align: center;
+    background: white;
+}
+
+.contact p {
+    margin: 8px 0;
+}
+
+/* FOOTER */
+footer {
+    background: #0750a0;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* MOBILE DESIGN */
+@media (max-width: 768px) {
+
+    .header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+}
+/* =========================
+   AJ FROZEN FOOD SHOP
+========================= */
+
+.shop-section {
+    padding: 45px 0 70px;
+    background: #f4f8fc;
+}
+
+/* SEARCH BOX */
+#search {
+    width: 100%;
+    padding: 16px;
+    border: 2px solid #d5e5f2;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-bottom: 25px;
+    outline: none;
+}
+
+#search:focus {
+    border-color: #0750a0;
+}
+
+/* CATEGORY FILTERS */
+#filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.filter-btn {
+    padding: 10px 18px;
+    border: 1px solid #0750a0;
+    border-radius: 25px;
+    background: white;
+    color: #0750a0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #0750a0;
+    color: white;
+}
+
+/* PRODUCT GRID */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 20px;
+}
+
+/* PRODUCT CARD */
+.product-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* PRODUCT IMAGE AREA */
+.product-image {
+    height: 180px;
+    background: #eaf5fc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-image span {
+    font-size: 65px;
+}
+
+/* PRODUCT INFORMATION */
+.product-info {
+    padding: 18px;
+}
+
+.product-category {
+    color: #159ed0;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.product-info h3 {
+    color: #0750a0;
+    margin: 10px 0;
+    font-size: 19px;
+}
+
+.product-info p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.product-price {
+    color: #0750a0;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.product-price small {
+    font-size: 13px;
+    color: #777;
+}
+
+.no-products {
+    padding: 30px;
+    text-align: center;
+    color: #777;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+@media (max-width: 550px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #filters {
+        gap: 7px;
+    }
+
+    .filter-btn {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+}
+/* AJ Frozen Food Shopping Cart */
+
+#cart-section {
+    background: #ffffff;
+    padding: 25px;
+    margin: 40px auto;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+#cart-section h2 {
+    color: #0750a0;
+    margin-bottom: 25px;
+}
+
+.cart-item {
+    background: #eaf5fc;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.cart-item h3 {
+    color: #0750a0;
+    margin-bottom: 8px;
+}
+
+.cart-item button {
+    background: #0750a0;
+    color: white;
+    border: none;
+    padding: 8px 13px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cart-item button:hover {
+    background: #159ed0;
+}
+
+#cart-total {
+    color: #0750a0;
+    font-size: 22px;
+    margin-top: 20px;
+}
+/* AJ Frozen Food Sliding Cart */
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+    z-index: 30;
+}
+
+.cart {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100%;
+    width: min(400px, 100%);
+    background: white;
+    display: flex;
+    flex-direction: column;
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+    z-index: 40;
+    box-shadow: -8px 0 30px rgba(0, 0, 0, 0.12);
+}
+
+.cart-open .overlay {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.cart-open .cart {
+    transform: none;
+}
+
+.cart-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #eaf5fc;
+}
+
+.cart-head h2 {
+    color: #0750a0;
+}
+
+.cart-items {
+    padding: 15px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.cart-foot {
+    padding: 20px;
+    border-top: 1px solid #eaf5fc;
+    color: #0750a0;
+}
+
+
+
+#checkout-form button {
+    background: #0750a0;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+/* Toast notification */
+.toast {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translate(-50%, 150%);
+    background: #0750a0;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 30px;
+    transition: transform 0.3s ease;
+    z-index: 100;
+}
+
+.toast.show {
+    transform: translate(-50%, 0);
+}
+/* RESPONSIVE DESIGN - FROM THE PDF */
+
+@media (max-width: 800px) {
+    .hero-inner {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-art {
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    .toolbar-right {
+        width: 100%;
+    }
+
+    .toolbar input {
+        flex: 1;
+        min-width: 0;
+    }
+}
+
+@media (max-width: 640px) {
+    .nav {
+        gap: 1rem;
+    }
+
+    .nav-toggle {
+        display: block;
+        margin-left: auto;
+        order: 2;
+    }
+
+    .cart-btn {
+        order: 3;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        gap: 0;
+        background: var(--bg);
+        border-bottom: 1px solid var(--border);
+    }
+   
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 1rem 4%;
+        border-top: 1px solid var(--border);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+/* SERVICE HIGHLIGHTS */
+.service-highlights {
+    background: #ffffff;
+    padding: 40px 6%;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.service-item {
+    text-align: center;
+    padding: 25px 15px;
+    background: #eaf5fc;
+    border-radius: 12px;
+}
+
+.service-item span {
+    font-size: 35px;
+}
+
+.service-item h3 {
+    color: #0750a0;
+    margin: 12px 0;
+}
+
+.service-item p {
+    color: #555555;
+    font-size: 14px;
+}
+@media (max-width: 800px) {
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* PRODUCTS SECTION */
+.products {
+    background: #ffffff;
+    padding: 60px 6%;
+    text-align: center;
+}
+
+.products h2 {
+    color: #0750a0;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.products p {
+    color: #555555;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+/* CONTACT SECTION */
+.contact {
+    background: #0750a0;
+    color: white;
+    padding: 50px 6%;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+/* PRODUCT IMAGE SIZE */
+.product-image {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
